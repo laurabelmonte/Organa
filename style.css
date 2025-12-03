@@ -1,0 +1,140 @@
+/* Estilização da Tela de Login/Cadastro */
+body {
+    background: linear-gradient(135deg, #a779e9, #6d63ef); 
+    font-family: Arial, sans-serif;
+}
+
+.logo-text {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.logo-text-small {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4e38c9;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.auth-box .form-control {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+}
+
+#btn-entrar {
+    background-color: #4e38c9;
+    border-color: #4e38c9;
+}
+
+#btn-cadastrar-link {
+    background-color: #7966f3;
+    border-color: #7966f3;
+}
+
+/* Estilização do Painel Kanban */
+.kanban-container {
+    background-color: white;
+    border-radius: 10px;
+    width: 95%;
+    max-width: 1200px;
+    min-height: 80vh;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.kanban-board {
+    display: flex;
+    gap: 15px;
+    flex-wrap: nowrap;
+}
+
+.kanban-column {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    min-height: 50vh; /* Para visualização */
+}
+
+.column-title {
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.a_fazer {
+    background-color: #f7941d; 
+}
+
+.em_andamento {
+    background-color: #ffcc00; 
+}
+
+.feito {
+    background-color: #38c172; 
+}
+
+/* Estilização dos Cards de Tarefa */
+.task-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 20px; 
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    cursor: grab; 
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+.task-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task-card.dragging {
+    opacity: 0.5;
+    border: 2px dashed #4e38c9;
+}
+
+.task-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #4e38c9;
+}
+
+.task-meta {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.task-actions {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.task-card:hover .task-actions {
+    opacity: 1;
+}
+
+.task-actions button {
+    border: none;
+    background: transparent;
+    font-size: 0.9rem;
+    padding: 2px;
+}
